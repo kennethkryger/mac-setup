@@ -31,9 +31,7 @@ cask "slack"
 cask "logitech-g-hub"
 
 # Applications
-cask "affinity-designer"
-cask "affinity-photo"
-cask "affinity-publisher"
+cask "affinity"
 cask "capcut"
 cask "chatgpt"
 cask "elgato-stream-deck"
