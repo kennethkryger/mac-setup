@@ -4,7 +4,7 @@ brew "zsh-completions"
 cask "iterm2"
 
 # Development
-brew "azure-cli"
+cask "azure-cli"
 cask "microsoft/aspire/aspire"
 cask "claude"
 cask "claude-code"
