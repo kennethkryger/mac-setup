@@ -39,11 +39,6 @@ That's it. The script takes it from there.
 
 ## 🧭 How it works
 
-```mermaid
-flowchart LR
-    Q["❓ Questions"] --> H["🍺 Homebrew"] --> R["📥 Repo"] --> B["📦 Brewfile"] --> S["🔧 Configure"] --> C["✅ Checklist"]
-```
-
 | | Step | What happens | What you're asked |
 | :-: | --- | --- | --- |
 | ❓ | **Questions** | Asks for the details it needs before the long installs start. | Where to put the repo (default `~/Source/mac-setup`, asked only when you use the Quick start command) · Your Git name and email · Which SSH key to use, if you already have one |
