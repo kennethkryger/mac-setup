@@ -241,22 +241,20 @@ ok "Commits are signed with $SSH_KEY"
 # --------------------------------------------------------------------------
 step "3. Development tools"
 
-# Rancher Desktop uses these defaults only on first launch, before it has saved settings.
-RD_PROFILE="$HOME/Library/Preferences/io.rancherdesktop.profile.defaults.plist"
-if [[ -f "$RD_PROFILE" ]]; then
-  ok "Rancher Desktop defaults profile exists"
-elif /usr/libexec/PlistBuddy \
-       -c "Add :containerEngine dict" \
-       -c "Add :containerEngine:name string moby" \
-       -c "Add :application dict" \
-       -c "Add :application:adminAccess bool true" \
-       "$RD_PROFILE" >/dev/null && plutil -lint -s "$RD_PROFILE"; then
-  ok "Rancher Desktop will start with dockerd (moby) and administrative access"
+# Only on Rancher Desktop's first start (it creates ~/.rd then); otherwise its settings are left alone.
+RDCTL="/Applications/Rancher Desktop.app/Contents/Resources/resources/darwin/bin/rdctl"
+if [[ -d "$HOME/.rd" ]]; then
+  ok "Rancher Desktop has been set up before. Leaving its settings alone."
+elif [[ -x "$RDCTL" ]]; then
+  if "$RDCTL" start --container-engine.name=moby --application.admin-access=true; then
+    ok "Starting Rancher Desktop with dockerd (moby) and administrative access"
+  else
+    warn "Couldn't start Rancher Desktop. Open it and set these in Preferences instead."
+  fi
 else
-  rm -f "$RD_PROFILE"   # Rancher Desktop won't start if the profile can't be read
-  warn "Couldn't write the Rancher Desktop profile. Set it in Preferences instead."
+  warn "Rancher Desktop isn't installed"
 fi
-todo "Open Rancher Desktop, then check that 'docker run hello-world' works"
+todo "When Rancher Desktop is running, check that 'docker run hello-world' works"
 
 if command -v dotnet >/dev/null; then
   ok ".NET SDKs: $(dotnet --list-sdks | awk '{print $1}' | paste -sd ' ' -)"
