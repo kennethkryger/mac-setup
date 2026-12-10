@@ -47,7 +47,7 @@ That's it. The script takes it from there.
 | 📦 | **Brewfile** | Installs everything in the [Brewfile](Brewfile). | Your password, for some installers |
 | 🐚 | **Shell** | Adds completions, Powerlevel10k and SSH key loading to `~/.zshrc`. | *Make Homebrew's zsh your login shell?* |
 | 🔐 | **Git and GitHub** | Sets your Git name and email. Uses the SSH key you picked, or creates a new one, and stores its passphrase in the Keychain. Signs you in to GitHub, uploads the key as an authentication key and a signing key, and turns on commit signing, so your commits get the **Verified** badge. | Your SSH key's passphrase · GitHub sign-in in the browser |
-| 🛠️ | **Dev tools** | Sets Rancher Desktop to start with dockerd (moby) and administrative access, so `/var/run/docker.sock` exists for TestContainers. Lists the installed .NET SDKs. | *Sign in to Azure?* (only if you aren't signed in already) · *Sign in to Claude Code?* |
+| 🛠️ | **Dev tools** | On Rancher Desktop's first start, sets it to dockerd (moby) with administrative access, so `/var/run/docker.sock` exists for TestContainers. Lists the installed .NET SDKs. | *Sign in to Azure?* (only if you aren't signed in already) · *Sign in to Claude Code?* |
 | 🔑 | **Apps** | Opens the apps you need to sign in to, if you want. | *Open the apps you need to sign in to?* |
 | ✅ | **Checklist** | Prints what's left to do by hand. | — |
 
@@ -133,12 +133,12 @@ That's it. The script takes it from there.
 The script prints this list when it finishes:
 
 - [ ] **Powerlevel10k:** Open iTerm2 and run `exec zsh`. The wizard starts and offers to install the font it needs.
-- [ ] **Rancher Desktop:** Open it and check that `docker run hello-world` works.
+- [ ] **Docker:** When Rancher Desktop is running, check that `docker run hello-world` works.
 - [ ] **Copilot CLI:** Run `copilot`, then `/login`.
 - [ ] **Permissions:** Approve apps under **System Settings → Privacy & Security** the first time they ask: TeamViewer, Superwhisper, Logitech G HUB, NordVPN, Parallels and Elgato.
 
 > [!IMPORTANT]
-> Rancher Desktop only uses the script's defaults on its **first launch**. If it was already set up, choose **dockerd (moby)** and **administrative access** in its Preferences yourself.
+> The script only sets up Rancher Desktop if it has **never been started** on this Mac. If it was already set up, choose **dockerd (moby)** and **administrative access** in its Preferences yourself.
 
 > [!NOTE]
 > macOS doesn't let scripts approve apps under Privacy & Security, so you have to do that step yourself.
