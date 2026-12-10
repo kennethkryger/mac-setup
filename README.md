@@ -1,4 +1,4 @@
-# mac-setup
+# Mac Setup
 
 A ready-made setup for a new Mac: the apps come from one [Brewfile](Brewfile), and [setup.sh](setup.sh) sets up the rest.
 
