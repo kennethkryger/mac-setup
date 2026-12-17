@@ -58,10 +58,10 @@ That's it. The script takes it from there.
 
 | App | What it's for |
 | --- | --- |
+| iTerm2 | Terminal app |
+| Powerlevel10k | A fast, informative zsh prompt |
 | zsh | Homebrew's own zsh, which `brew upgrade` keeps up to date |
 | zsh-completions | Extra tab completions for zsh |
-| Powerlevel10k | A fast, informative zsh prompt |
-| iTerm2 | Terminal app |
 
 </details>
 
@@ -70,25 +70,25 @@ That's it. The script takes it from there.
 
 | App | What it's for |
 | --- | --- |
-| .NET SDK | Build and run .NET apps |
 | Aspire | The Aspire CLI |
-| Node.js | JavaScript runtime, with npm |
-| PowerShell | PowerShell for macOS |
-| Git | Homebrew's own Git, which `brew upgrade` keeps up to date |
-| GitHub CLI | `gh`: GitHub from the terminal |
 | Azure CLI | `az`: Azure from the terminal |
-| Rancher Desktop | Docker containers and Kubernetes |
-| JetBrains Rider | .NET IDE |
-| Visual Studio Code | Code editor |
-| Postman | API testing |
 | Azure Storage Explorer | Browse Azure Storage accounts |
 | Claude | Claude desktop app |
 | Claude Code | Claude's coding agent in the terminal |
+| Git | Homebrew's own Git, which `brew upgrade` keeps up to date |
+| GitHub CLI | `gh`: GitHub from the terminal |
 | GitHub Copilot CLI | Copilot in the terminal |
+| JetBrains Rider | .NET IDE |
 | Linear | Issue tracking |
 | Miro | Online whiteboard |
+| .NET SDK | Build and run .NET apps |
+| Node.js | JavaScript runtime, with npm |
 | Obsidian | Markdown notes |
+| Postman | API testing |
+| PowerShell | PowerShell for macOS |
+| Rancher Desktop | Docker containers and Kubernetes |
 | Superwhisper | Voice dictation |
+| Visual Studio Code | Code editor |
 
 </details>
 
@@ -97,9 +97,9 @@ That's it. The script takes it from there.
 
 | App | What it's for |
 | --- | --- |
+| Logitech G HUB | Settings for Logitech G headsets, mice and keyboards |
 | Microsoft Teams | Chat and meetings |
 | Slack | Team chat |
-| Logitech G HUB | Settings for Logitech G headsets, mice and keyboards |
 
 </details>
 
@@ -111,14 +111,14 @@ That's it. The script takes it from there.
 | Affinity | Design, photo editing and page layout |
 | CapCut | Video editing |
 | ChatGPT | ChatGPT desktop app |
-| Elgato Stream Deck | Stream Deck software |
 | Elgato Control Center | Control Elgato lights |
+| Elgato Stream Deck | Stream Deck software |
 | Google Chrome | Web browser |
 | Microsoft Edge | Web browser |
-| Microsoft Word | Documents |
 | Microsoft Excel | Spreadsheets |
-| OneDrive | Microsoft cloud storage |
+| Microsoft Word | Documents |
 | NordVPN | VPN |
+| OneDrive | Microsoft cloud storage |
 | Parallels Desktop | Windows and Linux virtual machines |
 | Parallels Toolbox | A collection of small Mac utilities |
 | PDF Expert | Read, edit and sign PDFs |

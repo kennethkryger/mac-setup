@@ -1,11 +1,11 @@
 # Shell
+cask "iterm2"
 brew "zsh"
 brew "zsh-completions"
-cask "iterm2"
 
 # Development
-cask "azure-cli"
 cask "microsoft/aspire/aspire"
+cask "azure-cli"
 cask "claude"
 cask "claude-code"
 cask "copilot-cli"
@@ -26,22 +26,22 @@ cask "superwhisper"
 cask "visual-studio-code"
 
 # Communication
+cask "logitech-g-hub"
 cask "microsoft-teams"
 cask "slack"
-cask "logitech-g-hub"
 
 # Applications
 cask "affinity"
 cask "capcut"
 cask "chatgpt"
-cask "elgato-stream-deck"
 cask "elgato-control-center"
+cask "elgato-stream-deck"
 cask "google-chrome"
-cask "onedrive"
 cask "microsoft-edge"
 cask "microsoft-excel"
 cask "microsoft-word"
 cask "nordvpn"
+cask "onedrive"
 cask "parallels"
 cask "parallels-toolbox"
 cask "pdf-expert"
