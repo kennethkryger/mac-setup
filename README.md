@@ -44,7 +44,7 @@ That's it. The script takes it from there.
 | ❓ | **Questions** | Asks for the details it needs before the long installs start. | Where to put the repo (default `~/Source/mac-setup`, asked only when you use the Quick start command) · Your Git name and email · Which SSH key to use, if you already have one |
 | 🍺 | **Homebrew** | Installs Homebrew if it's missing, together with the Xcode Command Line Tools (which include git). Adds Homebrew to `~/.zprofile`. | Your password |
 | 📥 | **Repo** | Clones this repo, or pulls the latest changes if it's already there. If you run the script from inside the repo, it uses that copy as it is. | — |
-| 📦 | **Brewfile** | Installs everything in the [Brewfile](Brewfile). | Your password, for some installers |
+| 📦 | **Brewfile** | Trusts the Brewfile's formulae and casks from third-party taps (Aspire), which Homebrew won't install otherwise. Installs everything in the [Brewfile](Brewfile). | Your password, for some installers |
 | 🐚 | **Shell** | Adds completions, Powerlevel10k and SSH key loading to `~/.zshrc`. | *Make Homebrew's zsh your login shell?* |
 | 🔐 | **Git and GitHub** | Sets your Git name and email. Uses the SSH key you picked, or creates a new one, and stores its passphrase in the Keychain. Signs you in to GitHub, uploads the key as an authentication key and a signing key, and turns on commit signing, so your commits get the **Verified** badge. | Your SSH key's passphrase · GitHub sign-in in the browser |
 | 🛠️ | **Dev tools** | On Rancher Desktop's first start, sets it to dockerd (moby) with administrative access, so `/var/run/docker.sock` exists for TestContainers. Lists the installed .NET SDKs. | *Sign in to Azure?* (only if you aren't signed in already) · *Sign in to Claude Code?* |

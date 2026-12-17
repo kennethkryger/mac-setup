@@ -141,6 +141,19 @@ fi
 # --------------------------------------------------------------------------
 step "Brewfile"
 
+# Homebrew only loads formulae and casks from third-party taps that you trust.
+# Trust just the ones the Brewfile names (like microsoft/aspire/aspire), not their whole taps.
+if brew trust --help >/dev/null 2>&1; then
+  while read -r kind name; do
+    flag="--formula"; [[ "$kind" == cask ]] && flag="--cask"
+    if brew tap "${name%/*}" >/dev/null 2>&1 && brew trust "$flag" "$name" >/dev/null; then
+      ok "Trusted $name"
+    else
+      warn "Couldn't trust $name. Run 'brew trust $flag $name' yourself."
+    fi
+  done < <(sed -nE 's#^(brew|cask) "([^"/]+/[^"/]+/[^"/]+)".*#\1 \2#p' "$REPO_DIR/Brewfile")
+fi
+
 if brew bundle check --file="$REPO_DIR/Brewfile" >/dev/null 2>&1; then
   ok "Everything in the Brewfile is installed"
 else
